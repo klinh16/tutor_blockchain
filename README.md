@@ -171,6 +171,8 @@ Contract on Stellar Expert (Testnet):
 
 
 # Interaction Screenshots
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a0445392-c54f-4a3b-b4b1-6cecd6f2b1cc" />
+
 
 ### Booking Creation and Escrow Deposit
 `screenshot_create_booking.png`
